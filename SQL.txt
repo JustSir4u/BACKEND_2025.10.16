@@ -1,0 +1,18 @@
+CREATE DATABASE konyvtar;
+
+CREATE TABLE konyvek (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    cim VARCHAR(200),
+    oldalszam INT,
+    elerheto BOOLEAN,
+    kiadas_datuma DATE,
+    tema VARCHAR(100)
+);
+
+INSERT INTO konyvek (cim, oldalszam, elerheto, kiadas_datuma, tema) VALUES
+('A Gyűrűk Ura', 1137, TRUE, '1954-07-29', 'Fantasy'),
+('Egri csillagok', 552, FALSE, '1899-01-01', 'Történelmi regény'),
+('Galaxis útikalauz stopposoknak', 224, TRUE, '1979-10-12', 'Sci-fi'),
+('Pál utcai fiúk', 240, TRUE, '1906-01-01', 'Ifjúsági'),
+('1984', 328, FALSE, '1949-06-08', 'Disztópia');
+
